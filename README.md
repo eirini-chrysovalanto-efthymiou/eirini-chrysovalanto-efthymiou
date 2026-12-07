@@ -6,11 +6,13 @@ I am interested in scientific programming, data analysis and the connection betw
 
 ## Featured project: SignalScope
 
-[Open SignalScope](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/projects/signalscope) to follow a reproducible data workflow from CSV validation in Python to SQL analysis in SQLite and an interactive HTML dashboard. The demo uses clearly labelled synthetic Wi‑Fi measurements.
+**From 72 Wi‑Fi measurements to an interactive dashboard.** SignalScope is the featured data project in my portfolio. It validates CSV records in Python, stores them in SQLite, and compares connection quality across locations and frequency bands.
 
-- **See the result:** [dashboard preview file](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/projects/signalscope/preview.html). Download the file and open it in a browser.
-- **See how it works:** [run it locally](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/projects/signalscope#run-it), or review the [automated checks](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/actions).
-- **More data work:** [SQL with SQLite and MySQL](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/sql-learning-path) · [BI foundations and a tested ETL model](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/bi-learning-path).
+![SignalScope dashboard showing 72 synthetic samples, download and latency metrics, and comparison charts](assets/signalscope-dashboard.webp)
+
+**What the demo shows:** Select 5 GHz and the dashboard updates from 72 samples to 36. It recalculates the charts and the average download speed (123.2 Mbps across all bands; 147.0 Mbps in the 5 GHz subset). The data are synthetic; these figures demonstrate the workflow, not real network performance.
+
+[Project](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/projects/signalscope) · [Python import](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/projects/signalscope/signalscope/storage.py) · [SQL analysis](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/projects/signalscope/signalscope/analysis.sql) · [Automated checks](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/actions)
 
 ## Selected work
 
