@@ -8,6 +8,8 @@ I am interested in scientific programming, data analysis and the connection betw
 
 | Project | What to look at | Tools |
 | --- | --- | --- |
+| [C Fundamentals & Numerical Practice](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/c-learning-path) | Eight compiled examples covering arrays, pointers, structs, numerical functions and files | C17 / GCC / runtime checks |
+| [BI Foundations](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/bi-learning-path) | Tested ETL/star model, Power Query and DAX source, Tableau calculation guides; native desktop reports require validation | Python / SQLite / Power BI & Tableau study material |
 | [SQL Fundamentals & Retail Analytics](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/sql-learning-path) | Ten SQL chapters with a shared database, checked queries, Greek guides and a retail analytics case | SQL / SQLite / Python test runner |
 | [Python Fundamentals & Data Analysis](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/python-learning-path) | Ten practice chapters, Greek guides and a retail-data analysis case with synthetic data | Python / NumPy / Pandas / Matplotlib / Plotly |
 | [SignalScope](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/projects/signalscope) | CSV validation, transactional imports, SQL analysis and an offline Wi-Fi dashboard; synthetic demo data and attributed open-source reuse | Python / SQLite / HTML / JavaScript |
@@ -24,6 +26,6 @@ These are educational projects. Each repository explains its scope, provides a s
 - **Certification:** Data Science Professional, issued by Workearly in March 2024.
 - **Currently studying:** Data Analytics with SQL & Python, with further practice in database queries and data processing.
 
-I also participate in the design team of **Sky**, a student application currently under development. The public repositories above are the starting point for reviewing my numerical programming work.
+The public repositories above provide educational examples for reviewing my numerical programming and data analysis practice.
 
 I am looking for opportunities to learn through research, practical projects and collaboration with people from different disciplines.
