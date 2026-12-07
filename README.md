@@ -1,0 +1,26 @@
+# Eirini Chrysovalanto Efthymiou
+
+Undergraduate Physics student at the University of Ioannina, Greece.
+
+I am interested in scientific programming, data analysis and the connection between mathematical models and physical systems. This profile brings together my university exercises and small numerical projects.
+
+## Selected work
+
+| Project | What to look at | Tools |
+| --- | --- | --- |
+| [Telecommunications fundamentals](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB) | Sampling, Gaussian noise, carrier signals and matrix exercises | GNU Octave / MATLAB syntax |
+| [Matrix operations with loops](https://github.com/eirini-chrysovalanto-efthymiou/Matlab-_matrix_with_loops) | Element-wise transformations, indexing, loops and extrema | GNU Octave / MATLAB syntax |
+| [Euler form converter](https://github.com/eirini-chrysovalanto-efthymiou/euler-form-converter_Octave-) | Complex numbers, functions and input validation | GNU Octave / MATLAB syntax |
+
+These are educational projects. Each repository explains its scope, provides a starting example and retains my original learning material alongside reviewed examples.
+
+## Background
+
+- **University coursework:** C programming, mathematics, probability and statistics, and telecommunications laboratory work with GNU Octave.
+- **Data analysis training:** Python, NumPy, Pandas, SQL, Power BI and Tableau through Workearly.
+- **Certification:** Data Science Professional, issued by Workearly in March 2024.
+- **Currently studying:** Data Analytics with SQL & Python, with further practice in database queries and data processing.
+
+I also participate in the design team of **Sky**, a student application currently under development. The public repositories above are the starting point for reviewing my numerical programming work.
+
+I am looking for opportunities to learn through research, practical projects and collaboration with people from different disciplines.
