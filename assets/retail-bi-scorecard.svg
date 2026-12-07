@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 470" width="980" height="470">
+<rect x="0" y="0" width="980" height="470" rx="0" fill="white" stroke="none" stroke-width="0"/>
+<text x="490.0" y="34" font-size="19" fill="#17123a" font-weight="700" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif">Retail BI Scorecard — synthetic sales</text>
+<rect x="40" y="52" width="290" height="74" rx="12" fill="#efecf8" stroke="#3a2f6b" stroke-width="1.6"/>
+<text x="185.0" y="92" font-size="22" fill="#17123a" font-weight="800" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif">EUR 1.28M</text>
+<text x="185.0" y="114" font-size="12" fill="#4b4668" font-weight="600" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif">Revenue</text>
+<rect x="355" y="52" width="290" height="74" rx="12" fill="#efecf8" stroke="#7c5cff" stroke-width="1.6"/>
+<text x="500.0" y="92" font-size="22" fill="#17123a" font-weight="800" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif">18,420</text>
+<text x="500.0" y="114" font-size="12" fill="#4b4668" font-weight="600" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif">Orders</text>
+<rect x="670" y="52" width="290" height="74" rx="12" fill="#efecf8" stroke="#2a9d8f" stroke-width="1.6"/>
+<text x="815.0" y="92" font-size="22" fill="#17123a" font-weight="800" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif">EUR 69.4</text>
+<text x="815.0" y="114" font-size="12" fill="#4b4668" font-weight="600" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif">Avg order value</text>
+<text x="48" y="175" font-size="13" fill="#17123a" font-weight="700" text-anchor="start" font-family="Segoe UI,Helvetica,Arial,sans-serif">Revenue by month (EUR 000s)</text>
+<line x1="48" y1="390.0" x2="608" y2="390.0" stroke="#e2def0" stroke-width="1"/>
+<text x="40" y="394.0" font-size="9" fill="#4b4668" font-weight="normal" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif">0</text>
+<line x1="48" y1="345.0" x2="608" y2="345.0" stroke="#e2def0" stroke-width="1"/>
+<text x="40" y="349.0" font-size="9" fill="#4b4668" font-weight="normal" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif">46</text>
+<line x1="48" y1="300.0" x2="608" y2="300.0" stroke="#e2def0" stroke-width="1"/>
+<text x="40" y="304.0" font-size="9" fill="#4b4668" font-weight="normal" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif">92</text>
+<line x1="48" y1="255.0" x2="608" y2="255.0" stroke="#e2def0" stroke-width="1"/>
+<text x="40" y="259.0" font-size="9" fill="#4b4668" font-weight="normal" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif">139</text>
+<line x1="48" y1="210.0" x2="608" y2="210.0" stroke="#e2def0" stroke-width="1"/>
+<text x="40" y="214.0" font-size="9" fill="#4b4668" font-weight="normal" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif">185</text>
+<rect x="56.86666666666667" y="304.3783783783784" width="28.93333333333333" height="85.62162162162163" rx="3" fill="#7c5cff" stroke="none" stroke-width="0"/>
+<text x="71.33333333333333" y="406" font-size="9.5" fill="#4b4668" font-weight="normal" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif">Jan</text>
+<rect x="103.53333333333333" y="310.2162162162162" width="28.93333333333333" height="79.78378378378379" rx="3" fill="#7c5cff" stroke="none" stroke-width="0"/>
+<text x="118.0" y="406" font-size="9.5" fill="#4b4668" font-weight="normal" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif">Feb</text>
+<rect x="150.2" y="295.6216216216216" width="28.93333333333333" height="94.37837837837837" rx="3" fill="#7c5cff" stroke="none" stroke-width="0"/>
+<text x="164.66666666666666" y="406" font-size="9.5" fill="#4b4668" font-weight="normal" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif">Mar</text>
+<rect x="196.86666666666667" y="288.81081081081084" width="28.93333333333333" height="101.1891891891892" rx="3" fill="#7c5cff" stroke="none" stroke-width="0"/>
+<text x="211.33333333333334" y="406" font-size="9.5" fill="#4b4668" font-weight="normal" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif">Apr</text>
+<rect x="243.53333333333333" y="282.97297297297297" width="28.93333333333333" height="107.02702702702703" rx="3" fill="#7c5cff" stroke="none" stroke-width="0"/>
+<text x="258.0" y="406" font-size="9.5" fill="#4b4668" font-weight="normal" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif">May</text>
+<rect x="290.2" y="275.18918918918916" width="28.93333333333333" height="114.8108108108108" rx="3" fill="#7c5cff" stroke="none" stroke-width="0"/>
+<text x="304.66666666666663" y="406" font-size="9.5" fill="#4b4668" font-weight="normal" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif">Jun</text>
+<rect x="336.8666666666667" y="296.5945945945946" width="28.93333333333333" height="93.4054054054054" rx="3" fill="#7c5cff" stroke="none" stroke-width="0"/>
+<text x="351.3333333333333" y="406" font-size="9.5" fill="#4b4668" font-weight="normal" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif">Jul</text>
+<rect x="383.5333333333333" y="300.48648648648646" width="28.93333333333333" height="89.51351351351352" rx="3" fill="#7c5cff" stroke="none" stroke-width="0"/>
+<text x="397.99999999999994" y="406" font-size="9.5" fill="#4b4668" font-weight="normal" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif">Aug</text>
+<rect x="430.2" y="272.27027027027026" width="28.93333333333333" height="117.72972972972973" rx="3" fill="#7c5cff" stroke="none" stroke-width="0"/>
+<text x="444.66666666666663" y="406" font-size="9.5" fill="#4b4668" font-weight="normal" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif">Sep</text>
+<rect x="476.8666666666667" y="258.64864864864865" width="28.93333333333333" height="131.35135135135135" rx="3" fill="#7c5cff" stroke="none" stroke-width="0"/>
+<text x="491.3333333333333" y="406" font-size="9.5" fill="#4b4668" font-weight="normal" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif">Oct</text>
+<rect x="523.5333333333333" y="244.05405405405406" width="28.93333333333333" height="145.94594594594594" rx="3" fill="#7c5cff" stroke="none" stroke-width="0"/>
+<text x="538.0" y="406" font-size="9.5" fill="#4b4668" font-weight="normal" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif">Nov</text>
+<rect x="570.1999999999999" y="217.78378378378378" width="28.93333333333333" height="172.21621621621622" rx="3" fill="#7c5cff" stroke="none" stroke-width="0"/>
+<text x="584.6666666666666" y="406" font-size="9.5" fill="#4b4668" font-weight="normal" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif">Dec</text>
+<text x="660" y="175" font-size="13" fill="#17123a" font-weight="700" text-anchor="start" font-family="Segoe UI,Helvetica,Arial,sans-serif">Revenue by category (EUR 000s)</text>
+<rect x="660" y="217.92" width="277.86046511627904" height="20.160000000000004" rx="3" fill="#3a2f6b" stroke="none" stroke-width="0"/>
+<text x="666" y="232.0" font-size="10" fill="#ffffff" font-weight="700" text-anchor="start" font-family="Segoe UI,Helvetica,Arial,sans-serif">Electronics</text>
+<text x="943.8604651162791" y="232.0" font-size="10" fill="#4b4668" font-weight="700" text-anchor="start" font-family="Segoe UI,Helvetica,Arial,sans-serif">412</text>
+<rect x="660" y="253.92" width="180.74418604651163" height="20.160000000000004" rx="3" fill="#3a2f6b" stroke="none" stroke-width="0"/>
+<text x="666" y="268.0" font-size="10" fill="#ffffff" font-weight="700" text-anchor="start" font-family="Segoe UI,Helvetica,Arial,sans-serif">Home</text>
+<text x="846.7441860465117" y="268.0" font-size="10" fill="#4b4668" font-weight="700" text-anchor="start" font-family="Segoe UI,Helvetica,Arial,sans-serif">268</text>
+<rect x="660" y="289.92" width="223.2325581395349" height="20.160000000000004" rx="3" fill="#3a2f6b" stroke="none" stroke-width="0"/>
+<text x="666" y="304.0" font-size="10" fill="#ffffff" font-weight="700" text-anchor="start" font-family="Segoe UI,Helvetica,Arial,sans-serif">Grocery</text>
+<text x="889.2325581395348" y="304.0" font-size="10" fill="#4b4668" font-weight="700" text-anchor="start" font-family="Segoe UI,Helvetica,Arial,sans-serif">331</text>
+<rect x="660" y="325.92" width="103.86046511627907" height="20.160000000000004" rx="3" fill="#3a2f6b" stroke="none" stroke-width="0"/>
+<text x="666" y="340.0" font-size="10" fill="#ffffff" font-weight="700" text-anchor="start" font-family="Segoe UI,Helvetica,Arial,sans-serif">Apparel</text>
+<text x="769.8604651162791" y="340.0" font-size="10" fill="#4b4668" font-weight="700" text-anchor="start" font-family="Segoe UI,Helvetica,Arial,sans-serif">154</text>
+<rect x="660" y="361.92" width="77.55813953488372" height="20.160000000000004" rx="3" fill="#3a2f6b" stroke="none" stroke-width="0"/>
+<text x="666" y="376.0" font-size="10" fill="#ffffff" font-weight="700" text-anchor="start" font-family="Segoe UI,Helvetica,Arial,sans-serif">Sports</text>
+<text x="743.5581395348837" y="376.0" font-size="10" fill="#4b4668" font-weight="700" text-anchor="start" font-family="Segoe UI,Helvetica,Arial,sans-serif">115</text>
+<text x="490.0" y="456" font-size="10.5" fill="#4b4668" font-weight="normal" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif">Python/SQLite ETL · star schema · cross-indexed revenue &amp; orders KPIs. Synthetic data for demonstration.</text>
+</svg>

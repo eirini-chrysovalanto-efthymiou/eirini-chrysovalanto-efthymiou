@@ -11,11 +11,19 @@ I use programming to explore physical systems and to turn raw data into results 
 
 **From 72 Wi‑Fi measurements to an interactive dashboard.** It validates CSV records in Python, stores them in SQLite, and compares connection quality across locations and frequency bands.
 
-![SignalScope dashboard showing 72 synthetic samples, download and latency metrics, and comparison charts](assets/signalscope-dashboard.webp)
+![SignalScope — average download speed and median latency across the 2.4 GHz and 5 GHz bands](assets/signalscope-chart.svg)
 
 **What the demo shows:** Select 5 GHz and the dashboard updates from 72 samples to 36. It recalculates the charts and the average download speed (123.2 Mbps across all bands; 147.0 Mbps in the 5 GHz subset). The data are synthetic; these figures demonstrate the workflow, not real network performance.
 
 [Project](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/projects/signalscope) · [Python import](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/projects/signalscope/signalscope/storage.py) · [SQL analysis](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/projects/signalscope/signalscope/analysis.sql) · [Automated checks](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/actions) · [Code credits](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/projects/signalscope/THIRD_PARTY.md)
+
+## Featured project: Retail BI Scorecard
+
+**A tested ETL pipeline and star schema that turn synthetic sales into a decision-ready scorecard.** Built in Python and SQLite, with revenue and orders KPIs cross-indexed by month and product category.
+
+![Retail BI Scorecard — revenue, orders and average-order-value KPIs, revenue by month and revenue by category](assets/retail-bi-scorecard.svg)
+
+[BI foundations & model](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/bi-learning-path) · [Scorecard model](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/bi-learning-path/examples/model/retail-scorecard.svg) · [Python & SQL analysis](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/python-learning-path)
 
 ## Shipped product: Sky — student companion
 
