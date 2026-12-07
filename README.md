@@ -8,6 +8,7 @@ I am interested in scientific programming, data analysis and the connection betw
 
 | Project | What to look at | Tools |
 | --- | --- | --- |
+| [Python Fundamentals & Data Analysis](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/python-learning-path) | Ten practice chapters, Greek guides and a retail-data analysis case with synthetic data | Python / NumPy / Pandas / Matplotlib / Plotly |
 | [SignalScope](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/projects/signalscope) | CSV validation, transactional imports, SQL analysis and an offline Wi-Fi dashboard; synthetic demo data and attributed open-source reuse | Python / SQLite / HTML / JavaScript |
 | [Telecommunications fundamentals](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB) | Sampling, Gaussian noise, carrier signals and matrix exercises | GNU Octave / MATLAB syntax |
 | [Matrix operations with loops](https://github.com/eirini-chrysovalanto-efthymiou/Matlab-_matrix_with_loops) | Element-wise transformations, indexing, loops and extrema | GNU Octave / MATLAB syntax |
