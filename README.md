@@ -1,9 +1,11 @@
 # Eirini Chrysovalanto Efthymiou
 
 **Physics undergraduate · University of Ioannina**  
-Scientific programming and data analysis with Python, SQL, GNU Octave, and C.
+Scientific programming and data analysis with Python, SQL, Power BI, and C.
 
-I use programming to explore physical systems and to turn raw data into results I can check and explain. My portfolio combines university lab work with applied practice. I earned Workearly’s **Data Science Professional** certification in March 2024 and am continuing training in SQL and Python.
+I use programming to explore physical systems and to turn raw data into results I can check and explain. My portfolio combines university lab work with applied practice and a shipped product. I earned Workearly's **Data Science Professional** certification in March 2024 and am continuing training in SQL and Python.
+
+**Skills:** Python (NumPy, Pandas, Matplotlib, Plotly) · SQL (MySQL, SQLite — joins, CTEs, window functions) · Power BI (Power Query, DAX) · Tableau · data cleaning & ETL · star-schema modelling & KPIs · C · GNU Octave / MATLAB
 
 ## Featured project: SignalScope
 
@@ -14,6 +16,14 @@ I use programming to explore physical systems and to turn raw data into results 
 **What the demo shows:** Select 5 GHz and the dashboard updates from 72 samples to 36. It recalculates the charts and the average download speed (123.2 Mbps across all bands; 147.0 Mbps in the 5 GHz subset). The data are synthetic; these figures demonstrate the workflow, not real network performance.
 
 [Project](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/projects/signalscope) · [Python import](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/projects/signalscope/signalscope/storage.py) · [SQL analysis](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/projects/signalscope/signalscope/analysis.sql) · [Automated checks](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/actions) · [Code credits](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/projects/signalscope/THIRD_PARTY.md)
+
+## Shipped product: Sky — student companion
+
+**Live:** [sky-foititiko.pages.dev](https://sky-foititiko.pages.dev/)
+
+A student-life web app for the University of Ioannina that brings the timetable, campus maps & city buses, notes and an exam-season plan into one mobile-first place. I worked on the design and testing; the standalone build and packaging are done in Python (with SymPy for symbolic maths), and it is hosted on Cloudflare Pages. Privacy-first — end-to-end encrypted notes and no selling of data.
+
+![Sky app — maps & city buses screen on mobile](assets/sky-app.png)
 
 ## Data analysis
 
@@ -33,3 +43,7 @@ I use programming to explore physical systems and to turn raw data into results 
 | [Euler form converter](https://github.com/eirini-chrysovalanto-efthymiou/euler-form-converter_Octave-) | Complex numbers, functions, and input validation in GNU Octave. |
 
 The examples are educational. The project READMEs describe the datasets, checks, and any limitations.
+
+## Languages
+
+Greek (native) · English — Proficiency (C2)
