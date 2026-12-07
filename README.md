@@ -4,6 +4,14 @@ Undergraduate Physics student at the University of Ioannina, Greece.
 
 I am interested in scientific programming, data analysis and the connection between mathematical models and physical systems. This profile brings together my university exercises and small numerical projects.
 
+## Featured project: SignalScope
+
+[Open SignalScope](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/projects/signalscope) to follow a reproducible data workflow from CSV validation in Python to SQL analysis in SQLite and an interactive HTML dashboard. The demo uses clearly labelled synthetic Wi‑Fi measurements.
+
+- **See the result:** [dashboard preview file](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/projects/signalscope/preview.html). Download the file and open it in a browser.
+- **See how it works:** [run it locally](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/projects/signalscope#run-it), or review the [automated checks](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/actions).
+- **More data work:** [SQL with SQLite and MySQL](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/sql-learning-path) · [BI foundations and a tested ETL model](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/bi-learning-path).
+
 ## Selected work
 
 | Project | What to look at | Tools |
