@@ -21,7 +21,7 @@ I use programming to explore physical systems and to turn raw data into results 
 | --- | --- |
 | [Python & retail-data analysis](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/python-learning-path) | Data preparation in NumPy and Pandas, charts in Matplotlib and Plotly, and an end-to-end case using synthetic sales data. |
 | [SQL & retail analytics](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/sql-learning-path) | Joins, CTEs, window functions, and transactions. The [MySQL 8.4 check](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/sql-learning-path/mysql) compares 50 statements against the SQLite results. |
-| [BI foundations](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/bi-learning-path) | A tested ETL pipeline and star schema, with reference KPIs and supporting Power Query, DAX, and Tableau study material. |
+| [BI foundations](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/bi-learning-path) | A verified [retail sales scorecard](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/bi-learning-path/examples/model/retail-scorecard.svg), backed by a tested ETL pipeline and star schema. Includes Power Query, DAX, and Tableau study material. |
 
 ## Scientific programming & coursework
 
