@@ -5,7 +5,17 @@ Scientific programming and data analysis with Python, SQL, Power BI, and C.
 
 I use programming to explore physical systems and to turn raw data into results I can check and explain. My portfolio combines university lab work with applied practice and a shipped product. I earned Workearly's **Data Science Professional** certification in March 2024 and am continuing training in SQL and Python.
 
-**Skills:** Python (NumPy, Pandas, Matplotlib, Plotly) · SQL (MySQL, SQLite — joins, CTEs, window functions) · Power BI (Power Query, DAX) · Tableau · data cleaning & ETL · star-schema modelling & KPIs · C · GNU Octave / MATLAB
+**Skills:** Python (NumPy, Pandas, SciPy, Matplotlib, Plotly) · SQL (MySQL, SQLite — joins, CTEs, window functions) · Power BI (Power Query, DAX) · Tableau · data cleaning & ETL · star-schema modelling & KPIs · C · GNU Octave / MATLAB
+
+## Featured project: LabScope
+
+**From a messy instrument export to checked results in Python, SQL, Power BI and Tableau.** 195 lab measurements (4 conditions plus blanks, 3 replicates, 12 hours) are cleaned with pandas and every decision is recorded. The data are stored in a SQLite star schema, analysed with SQL (CTEs, `RANK`, `LAG`) and compared against the control with Welch t-tests.
+
+![LabScope — signal over time, mean ± SD of replicates](assets/labscope-time-course.png)
+
+**What it shows:** Every planted data problem is caught. The duplicate row is removed. The empty cell, the detector saturation, the negative reading and the outlier stay in the table with a reason and are left out of the statistics. 191 of 195 points remain valid. Conditions A and C differ from the control (×1.50 and ×2.20, p < 0.001). Condition B is 4.6 % higher but not significant (p = 0.16), so it is not reported as an effect. The pipeline stops if SQL and pandas disagree. The data are synthetic.
+
+[Project](https://github.com/eirini-chrysovalanto-efthymiou/labscope) · [Cleaning (pandas)](https://github.com/eirini-chrysovalanto-efthymiou/labscope/blob/main/labscope/clean.py) · [SQL analysis](https://github.com/eirini-chrysovalanto-efthymiou/labscope/tree/main/sql) · [Statistics](https://github.com/eirini-chrysovalanto-efthymiou/labscope/blob/main/labscope/stats.py) · [Power BI & Tableau](https://github.com/eirini-chrysovalanto-efthymiou/labscope/tree/main/bi)
 
 ## Featured project: SignalScope
 
