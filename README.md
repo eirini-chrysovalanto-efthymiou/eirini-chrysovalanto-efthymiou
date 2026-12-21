@@ -9,16 +9,18 @@ My main focus is data analysis: working with raw data, checking its quality, ide
 
 ### 📊 Data analysis · main focus
 
-- 🟦 **Python** · pandas, NumPy, SciPy, Matplotlib, Plotly
-- 🟩 **SQL** · SQLite, MySQL, joins, CTEs, window functions
-- 🟨 **Power BI** · Power Query, DAX, data modelling
-- 🟧 **Tableau** · data visualisation, calculated fields
+- 🟦🟦🟦🟦 **Python** · pandas, NumPy, SciPy, Matplotlib, Plotly
+- 🟩🟩🟩🟩 **SQL** · SQLite, MySQL, joins, CTEs, window functions
+- 🟨🟨🟨🟨 **Power BI** · Power Query, DAX, data modelling
+- 🟧🟧🟧🟧 **Tableau** · data visualisation, calculated fields
 
 ### 🔬 Scientific computing & physics
 
-- 🟪 **GNU Octave / MATLAB** · signal simulation and numerical methods
-- 🔹 **C** · programming fundamentals and numerical coursework
-- 🟢 **matRad** · introductory hands-on treatment planning
+- 🟪🟪🟪 **GNU Octave / MATLAB** · signal simulation and numerical methods
+- 🟦🟦 **C** · programming fundamentals and numerical coursework
+- 🟩🟩 **matRad** · introductory hands-on treatment planning
+
+*Colour blocks group my current focus areas, not measured skill scores.*
 
 Experimental data analysis, statistics and measurement quality connect both areas.
 
