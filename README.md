@@ -27,33 +27,34 @@ Relevant university studies include Medical Physics and Radiation Physics, intro
 
 ## Selected data analysis projects
 
-### LabScope
-
-**From a messy instrument export to checked results in Python, SQL, Power BI and Tableau.** 195 lab measurements (4 conditions plus blanks, 3 replicates, 12 hours) are cleaned with pandas and every decision is recorded. The data are stored in a SQLite star schema, analysed with SQL (CTEs, `RANK`, `LAG`) and compared against the control with Welch t-tests.
-
-![LabScope — signal over time, mean ± SD of replicates](assets/labscope-time-course.png)
-
-**What it shows:** Every planted data problem is caught. The duplicate row is removed. The empty cell, the detector saturation, the negative reading and the outlier stay in the table with a reason and are left out of the statistics. 191 of 195 points remain valid. Conditions A and C differ from the control (×1.50 and ×2.20, p < 0.001). Condition B is 4.6 % higher but not significant (p = 0.16), so it is not reported as an effect. The pipeline stops if SQL and pandas disagree. The data are synthetic.
-
-[Project](https://github.com/eirini-chrysovalanto-efthymiou/labscope) · [Cleaning (pandas)](https://github.com/eirini-chrysovalanto-efthymiou/labscope/blob/main/labscope/clean.py) · [SQL analysis](https://github.com/eirini-chrysovalanto-efthymiou/labscope/tree/main/sql) · [Statistics](https://github.com/eirini-chrysovalanto-efthymiou/labscope/blob/main/labscope/stats.py) · [Power BI & Tableau](https://github.com/eirini-chrysovalanto-efthymiou/labscope/tree/main/bi)
-
-### SignalScope
-
-**From 72 Wi‑Fi measurements to an interactive dashboard.** It validates CSV records in Python, stores them in SQLite, and compares connection quality across locations and frequency bands.
-
-![SignalScope — average download speed and median latency across the 2.4 GHz and 5 GHz bands](assets/signalscope-chart.svg)
-
-**What the demo shows:** Select 5 GHz and the dashboard updates from 72 samples to 36. It recalculates the charts and the average download speed (123.2 Mbps across all bands; 147.0 Mbps in the 5 GHz subset). The data are synthetic; these figures demonstrate the workflow, not real network performance.
-
-[Project](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/projects/signalscope) · [Python import](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/projects/signalscope/signalscope/storage.py) · [SQL analysis](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/projects/signalscope/signalscope/analysis.sql) · [Automated checks](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/actions) · [Code credits](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/projects/signalscope/THIRD_PARTY.md)
-
-### Retail BI Scorecard
-
-**A tested ETL pipeline and star schema that turn synthetic sales into a decision-ready scorecard.** Built in Python and SQLite, with revenue and orders KPIs cross-indexed by month and product category.
-
-![Retail BI Scorecard — revenue, orders and average-order-value KPIs, revenue by month and revenue by category](assets/retail-bi-scorecard.svg)
-
-[BI foundations & model](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/bi-learning-path) · [Scorecard model](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/bi-learning-path/examples/model/retail-scorecard.svg) · [Python & SQL analysis](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/python-learning-path)
+<table>
+  <tr>
+    <td width="190" height="190" align="center" valign="middle"><img src="assets/labscope-time-course.png" width="170" alt="LabScope — signal over time, mean ± SD of replicates"></td>
+    <td valign="middle">
+      <h3>LabScope</h3>
+    <p><strong>From a messy instrument export to checked results in Python, SQL, Power BI and Tableau.</strong> 195 lab measurements (4 conditions plus blanks, 3 replicates, 12 hours) are cleaned with pandas and every decision is recorded. The data are stored in a SQLite star schema, analysed with SQL (CTEs, <code>RANK</code>, <code>LAG</code>) and compared against the control with Welch t-tests.</p>
+    <p><strong>What it shows:</strong> Every planted data problem is caught. The duplicate row is removed. The empty cell, the detector saturation, the negative reading and the outlier stay in the table with a reason and are left out of the statistics. 191 of 195 points remain valid. Conditions A and C differ from the control (×1.50 and ×2.20, p &lt; 0.001). Condition B is 4.6 % higher but not significant (p = 0.16), so it is not reported as an effect. The pipeline stops if SQL and pandas disagree. The data are synthetic.</p>
+    <p><a href="https://github.com/eirini-chrysovalanto-efthymiou/labscope">Project</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/labscope/blob/main/labscope/clean.py">Cleaning (pandas)</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/labscope/tree/main/sql">SQL analysis</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/labscope/blob/main/labscope/stats.py">Statistics</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/labscope/tree/main/bi">Power BI &amp; Tableau</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="190" height="190" align="center" valign="middle"><img src="assets/signalscope-chart.svg" width="170" alt="SignalScope — average download speed and median latency across the 2.4 GHz and 5 GHz bands"></td>
+    <td valign="middle">
+      <h3>SignalScope</h3>
+    <p><strong>From 72 Wi‑Fi measurements to an interactive dashboard.</strong> It validates CSV records in Python, stores them in SQLite, and compares connection quality across locations and frequency bands.</p>
+    <p><strong>What the demo shows:</strong> Select 5 GHz and the dashboard updates from 72 samples to 36. It recalculates the charts and the average download speed (123.2 Mbps across all bands; 147.0 Mbps in the 5 GHz subset). The data are synthetic; these figures demonstrate the workflow, not real network performance.</p>
+    <p><a href="https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/projects/signalscope">Project</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/projects/signalscope/signalscope/storage.py">Python import</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/projects/signalscope/signalscope/analysis.sql">SQL analysis</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/actions">Automated checks</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/projects/signalscope/THIRD_PARTY.md">Code credits</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="190" height="190" align="center" valign="middle"><img src="assets/retail-bi-scorecard.svg" width="170" alt="Retail BI Scorecard — revenue, orders and average-order-value KPIs, revenue by month and revenue by category"></td>
+    <td valign="middle">
+      <h3>Retail BI Scorecard</h3>
+    <p><strong>A tested ETL pipeline and star schema that turn synthetic sales into a decision-ready scorecard.</strong> Built in Python and SQLite, with revenue and orders KPIs cross-indexed by month and product category.</p>
+    <p><a href="https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/bi-learning-path">BI foundations &amp; model</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/bi-learning-path/examples/model/retail-scorecard.svg">Scorecard model</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/python-learning-path">Python &amp; SQL analysis</a></p>
+    </td>
+  </tr>
+</table>
 
 ## Data analysis
 
@@ -78,13 +79,16 @@ The examples are educational. The project READMEs describe the datasets, checks,
 
 These are application projects alongside my main focus on data analysis. The linked showcases describe their functionality and technology; I do not present web development as my primary specialisation.
 
-### Sky — student companion
-
-**Live:** [sky-foititiko.pages.dev](https://sky-foititiko.pages.dev/)
-
-A student-life web app for the University of Ioannina that brings the timetable, campus maps & city buses, notes and an exam-season plan into one mobile-first place. I worked on the design and testing; the standalone build and packaging are done in Python (with SymPy for symbolic maths), and it is hosted on Cloudflare Pages.
-
-![Sky app — maps & city buses screen on mobile](assets/sky-app.png)
+<table>
+  <tr>
+    <td width="190" height="190" align="center" valign="middle"><img src="assets/sky-app.png" width="170" alt="Sky app — maps &amp; city buses screen on mobile"></td>
+    <td valign="middle">
+      <h3>Sky — student companion</h3>
+    <p><strong>Live:</strong> <a href="https://sky-foititiko.pages.dev/">sky-foititiko.pages.dev</a></p>
+    <p>A student-life web app for the University of Ioannina that brings the timetable, campus maps &amp; city buses, notes and an exam-season plan into one mobile-first place. I worked on the design and testing; the standalone build and packaging are done in Python (with SymPy for symbolic maths), and it is hosted on Cloudflare Pages.</p>
+    </td>
+  </tr>
+</table>
 
 ### Sky Works — Pastry Shop Operations
 
