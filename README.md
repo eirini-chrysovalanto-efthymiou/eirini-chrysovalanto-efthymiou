@@ -7,13 +7,20 @@ My main focus is data analysis: working with raw data, checking its quality, ide
 
 ## Technical skills
 
-![Current technical focus: Python, SQL, Power BI and Tableau; scientific coursework in Octave/MATLAB, C and introductory matRad](assets/technical-focus.svg)
+### 📊 Data analysis · main focus
 
-*Bars indicate areas of focus, not measured coding hours or proficiency scores.*
+- 🟦 **Python** · pandas, NumPy, SciPy, Matplotlib, Plotly
+- 🟩 **SQL** · SQLite, MySQL, joins, CTEs, window functions
+- 🟨 **Power BI** · Power Query, DAX, data modelling
+- 🟧 **Tableau** · data visualisation, calculated fields
 
-**Data analysis:** pandas, NumPy, SciPy, Matplotlib, Plotly · SQLite, MySQL, joins, CTEs, window functions · Power Query, DAX, data modelling · Tableau calculated fields
+### 🔬 Scientific computing & physics
 
-**Scientific computing:** signal simulation, numerical methods, experimental data analysis, statistics and measurement quality · introductory treatment planning with matRad
+- 🟪 **GNU Octave / MATLAB** · signal simulation and numerical methods
+- 🔹 **C** · programming fundamentals and numerical coursework
+- 🟢 **matRad** · introductory hands-on treatment planning
+
+Experimental data analysis, statistics and measurement quality connect both areas.
 
 **Data Science Professional, Workearly** — March 2024. Training in Python, SQL, ETL, data warehousing and business intelligence. I am continuing my SQL and Python training through Workearly.
 
