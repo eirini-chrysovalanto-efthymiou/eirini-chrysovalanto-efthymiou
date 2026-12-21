@@ -62,6 +62,33 @@ A student-life web app for the University of Ioannina that brings the timetable,
 
 The examples are educational. The project READMEs describe the datasets, checks, and any limitations.
 
+## Applied software projects — showcases
+
+### Sky Works — Pastry Shop Operations
+
+**Business management platform for everyday retail and production workflows.**
+
+- Customer orders and deposits, inventory, product categories and price catalog.
+- Team calendar, employee notes, staff scheduling and distinct employee/owner access.
+- Business analytics and an SQL reporting workspace.
+
+**Technology:** React · TypeScript · Cloudflare Workers · Cloudflare D1 (SQL)
+
+[View project showcase](https://github.com/eirini-chrysovalanto-efthymiou/sky-works-showcase)
+
+### Shift Planner — Workforce Scheduling
+
+**Interactive workforce scheduling tool for flexible date ranges and staff coverage.**
+
+- Calendar-style shift assignments, staff lists, filtering, undo and batch editing.
+- Coverage monitoring and scheduling checks, with PDF and CSV export in supported environments.
+
+**Technology:** HTML · CSS · JavaScript
+
+[View project showcase](https://github.com/eirini-chrysovalanto-efthymiou/shift-planner-showcase)
+
+*Both are development showcases. Source code, private application links and business or employee data remain private.*
+
 ## Languages
 
 Greek (native) · English — Proficiency (C2)
