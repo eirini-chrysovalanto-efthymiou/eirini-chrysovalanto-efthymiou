@@ -7,7 +7,6 @@ University of Ioannina, Greece
 - 🔬 My interests are medical physics, quantitative imaging and experimental data analysis.
 - 🌱 I'm currently developing my Python, SQL, BI and scientific computing skills.
 - 🎯 I'm looking for research and traineeship opportunities where I can apply physics and data analysis together.
-- 📌 Explore my [featured projects](#selected-data-analysis-projects) and [scientific programming coursework](#scientific-programming--coursework) below.
 
 ## Tech stack
 
