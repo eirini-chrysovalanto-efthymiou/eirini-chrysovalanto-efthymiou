@@ -1,11 +1,54 @@
-# Eirini Chrysovalanto Efthymiou
+![Eirini Chrysovalanto Efthymiou — Physics, Data and Software](assets/profile-banner.svg)
+
+<p align="center">
+  <a href="#featured-project-labscope"><b>Featured projects</b></a> ·
+  <a href="#data-analysis"><b>Data analysis</b></a> ·
+  <a href="#scientific-programming--coursework"><b>Scientific programming</b></a> ·
+  <a href="#applied-software-projects--showcases"><b>Applied software</b></a>
+</p>
+
+## About me
 
 **Physics undergraduate · University of Ioannina**  
 Scientific programming and data analysis with Python, SQL, Power BI, and C.
 
 I use programming to explore physical systems and to turn raw data into results I can check and explain. My portfolio combines university lab work with applied practice and a shipped product. I earned Workearly's **Data Science Professional** certification in March 2024 and am continuing training in SQL and Python.
 
-**Skills:** Python (NumPy, Pandas, SciPy, Matplotlib, Plotly) · SQL (MySQL, SQLite — joins, CTEs, window functions) · Power BI (Power Query, DAX) · Tableau · data cleaning & ETL · star-schema modelling & KPIs · C · GNU Octave / MATLAB
+## Technical toolkit
+
+| 🧮 Scientific computing & programming | 📊 Data analytics & business intelligence |
+| :--- | :--- |
+| **Python** · NumPy, SciPy, Pandas | **SQL** · SQLite, MySQL |
+| **C** · arrays, pointers, structs, files | **Power BI** · Power Query, DAX |
+| **GNU Octave / MATLAB** · numerical methods, sampled signals, complex numbers | **Tableau** · calculated fields and dashboards |
+| [Scientific programming examples](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB) | [LabScope analytics workflow](https://github.com/eirini-chrysovalanto-efthymiou/labscope) |
+
+| 🛠️ Applied software technologies | 🔬 How I approach a project |
+| :--- | :--- |
+| **HTML · CSS · JavaScript** | Clean and validate raw data |
+| **React · TypeScript** (Sky Works showcase stack) | Model structured data and write reproducible queries |
+| **Cloudflare Workers · D1** (Sky Works showcase stack) | Check numerical results, test assumptions and document limitations |
+| [Shift Planner](https://github.com/eirini-chrysovalanto-efthymiou/shift-planner-showcase) · [Sky Works](https://github.com/eirini-chrysovalanto-efthymiou/sky-works-showcase) | [LabScope data quality](https://github.com/eirini-chrysovalanto-efthymiou/labscope/tree/main/sql) |
+
+<details>
+<summary><b>Explore the technical work</b> — click to expand</summary>
+
+- **Python:** [NumPy/Pandas exercises and retail data analysis](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/python-learning-path), [LabScope cleaning and statistics](https://github.com/eirini-chrysovalanto-efthymiou/labscope/tree/main/labscope).
+- **SQL:** [Joins, CTEs, window functions and MySQL verification](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/sql-learning-path).
+- **BI:** [Retail scorecard and model design](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/bi-learning-path), [LabScope DAX/Tableau measures and reference values](https://github.com/eirini-chrysovalanto-efthymiou/labscope/tree/main/bi).
+- **Scientific programming:** [Octave matrix operations](https://github.com/eirini-chrysovalanto-efthymiou/Matlab-_matrix_with_loops), [Euler form converter](https://github.com/eirini-chrysovalanto-efthymiou/euler-form-converter_Octave-), [C examples](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/c-learning-path).
+
+</details>
+
+## Portfolio at a glance
+
+| Project | Demonstrated work |
+| :--- | :--- |
+| [**LabScope**](#featured-project-labscope) | Synthetic lab instrument data, quality flags, SQL star schema, statistical analysis |
+| [**SignalScope**](#featured-project-signalscope) | Synthetic Wi-Fi measurements, validated imports and interactive dashboard |
+| [**Retail BI Scorecard**](#featured-project-retail-bi-scorecard) | Synthetic retail ETL, verified SQL metrics and scorecard |
+| [**Sky — student companion**](#shipped-product-sky--student-companion) | Responsive student-life app; design and testing |
+| [**Sky Works and Shift Planner**](#applied-software-projects--showcases) | Business operations and workforce scheduling showcases; private implementation |
 
 ## Featured project: LabScope
 
