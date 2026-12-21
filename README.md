@@ -8,6 +8,8 @@ University of Ioannina, Greece
 - 🌱 I'm currently developing my Python, SQL, BI and scientific computing skills.
 - 🎯 I'm looking for research and traineeship opportunities where I can apply physics and data analysis together.
 
+📌 [Explore my featured projects ↓](#featured-projects)
+
 ## Tech stack
 
 ### 📊 Data analysis · main focus
@@ -48,6 +50,8 @@ Certificate of participation, Aristotle University of Thessaloniki (AUTH) and GS
 Relevant university studies include Medical Physics and Radiation Physics, introductory dosimetry, radiation detectors, diagnostic imaging and experimental physics laboratories. My interests include quantitative medical image analysis and the reproducibility of measurements.
 
 *Additional matRad material will be added to this portfolio when ready.*
+
+<a name="featured-projects"></a>
 
 ## Selected data analysis projects
 
