@@ -7,17 +7,7 @@ My main focus is data analysis: working with raw data, checking its quality, ide
 
 ## Technical skills
 
-**Current focus**
-
-```text
-Python          ██████████  Data analysis
-SQL             ██████████  Data analysis
-Power BI        ██████████  Business intelligence
-Tableau         ██████████  Data visualisation
-Octave / MATLAB ██████░░░░  Scientific coursework
-C               ███░░░░░░░  Programming fundamentals
-matRad          ███░░░░░░░  Introductory training
-```
+![Current technical focus: Python, SQL, Power BI and Tableau; scientific coursework in Octave/MATLAB, C and introductory matRad](assets/technical-focus.svg)
 
 *Bars indicate areas of focus, not measured coding hours or proficiency scores.*
 
