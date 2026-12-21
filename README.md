@@ -1,28 +1,43 @@
-# Eirini Chrysovalanto Efthymiou
+# Hi, I'm Eirini Chrysovalanto Efthymiou 👋
 
 **Physics undergraduate | Data analysis & medical physics**  
 University of Ioannina, Greece
 
-My main focus is data analysis: working with raw data, checking its quality, identifying meaningful patterns and presenting results through statistics and visualisations. Studying physics has given me a foundation in experimental measurements, mathematics and quantitative problem-solving. I am particularly interested in applying these skills to medical physics, imaging and research data.
+- 📊 I enjoy working with raw data, finding patterns and turning measurements into reliable results.
+- 🔬 My interests are medical physics, quantitative imaging and experimental data analysis.
+- 🌱 I'm currently developing my Python, SQL, BI and scientific computing skills.
+- 🎯 I'm looking for research and traineeship opportunities where I can apply physics and data analysis together.
+- 📌 Explore my [featured projects](#selected-data-analysis-projects) and [scientific programming coursework](#scientific-programming--coursework) below.
 
-## Technical skills
+## Tech stack
 
 ### 📊 Data analysis · main focus
 
-- 🟦🟦🟦🟦 **Python** · pandas, NumPy, SciPy, Matplotlib, Plotly
-- 🟩🟩🟩🟩 **SQL** · SQLite, MySQL, joins, CTEs, window functions
-- 🟨🟨🟨🟨 **Power BI** · Power Query, DAX, data modelling
-- 🟧🟧🟧🟧 **Tableau** · data visualisation, calculated fields
+<p>
+  <img alt="Python" title="Python" width="36" height="36" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"> <b>Python</b> &nbsp;
+  <img alt="pandas" title="pandas" width="36" height="36" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg"> <b>pandas</b> &nbsp;
+  <img alt="NumPy" title="NumPy" width="36" height="36" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg"> <b>NumPy</b> &nbsp;
+  <img alt="Matplotlib" title="Matplotlib" width="36" height="36" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg"> <b>Matplotlib</b> &nbsp;
+  <img alt="Plotly" title="Plotly" width="36" height="36" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/plotly/plotly-original.svg"> <b>Plotly</b>
+</p>
+<p>
+  <img alt="SQLite" title="SQLite" width="36" height="36" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg"> <b>SQLite</b> &nbsp;
+  <img alt="MySQL" title="MySQL" width="36" height="36" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg"> <b>MySQL</b> &nbsp;
+  <img alt="Power BI" title="Power BI" width="36" height="36" src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_powerbi.svg"> <b>Power BI</b> &nbsp;
+  <img alt="Tableau" title="Tableau" width="36" height="36" src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/tableau-icon.svg"> <b>Tableau</b>
+</p>
+
+Python (including SciPy), SQL joins, CTEs and window functions, Power Query, DAX, data modelling and calculated fields.
 
 ### 🔬 Scientific computing & physics
 
-- 🟪🟪🟪 **GNU Octave / MATLAB** · signal simulation and numerical methods
-- 🟦🟦 **C** · programming fundamentals and numerical coursework
-- 🟩🟩 **matRad** · introductory hands-on treatment planning
+<p>
+  <img alt="MATLAB" title="MATLAB" width="36" height="36" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matlab/matlab-original.svg"> <b>MATLAB / GNU Octave</b> &nbsp;
+  <img alt="C" title="C" width="36" height="36" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg"> <b>C</b> &nbsp;
+  <b>⚛️ matRad</b>
+</p>
 
-*Colour blocks group my current focus areas, not measured skill scores.*
-
-Experimental data analysis, statistics and measurement quality connect both areas.
+Signal simulation, numerical methods, statistics, programming fundamentals and introductory hands-on treatment planning.
 
 **Data Science Professional, Workearly** — March 2024. Training in Python, SQL, ETL, data warehousing and business intelligence. I am continuing my SQL and Python training through Workearly.
 
