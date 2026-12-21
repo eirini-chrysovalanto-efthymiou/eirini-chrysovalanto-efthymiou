@@ -40,29 +40,45 @@ Relevant university studies include Medical Physics and Radiation Physics, intro
 
 <table>
   <tr>
-    <td width="190" height="190" align="center" valign="middle"><img src="assets/labscope-time-course.png" width="170" alt="LabScope — signal over time, mean ± SD of replicates"></td>
+    <td width="216" align="center" valign="middle"><a href="assets/labscope-time-course.png"><img src="assets/labscope-square.svg" width="205" height="205" alt="LabScope project preview"></a></td>
     <td valign="middle">
       <h3>LabScope</h3>
-    <p><strong>From a messy instrument export to checked results in Python, SQL, Power BI and Tableau.</strong> 195 lab measurements (4 conditions plus blanks, 3 replicates, 12 hours) are cleaned with pandas and every decision is recorded. The data are stored in a SQLite star schema, analysed with SQL (CTEs, <code>RANK</code>, <code>LAG</code>) and compared against the control with Welch t-tests.</p>
-    <p><strong>What it shows:</strong> Every planted data problem is caught. The duplicate row is removed. The empty cell, the detector saturation, the negative reading and the outlier stay in the table with a reason and are left out of the statistics. 191 of 195 points remain valid. Conditions A and C differ from the control (×1.50 and ×2.20, p &lt; 0.001). Condition B is 4.6 % higher but not significant (p = 0.16), so it is not reported as an effect. The pipeline stops if SQL and pandas disagree. The data are synthetic.</p>
-    <p><a href="https://github.com/eirini-chrysovalanto-efthymiou/labscope">Project</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/labscope/blob/main/labscope/clean.py">Cleaning (pandas)</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/labscope/tree/main/sql">SQL analysis</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/labscope/blob/main/labscope/stats.py">Statistics</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/labscope/tree/main/bi">Power BI &amp; Tableau</a></p>
+      <p><strong>Experimental data cleaning and statistical analysis</strong></p>
+      <ul>
+        <li>Cleaned 195 synthetic lab measurements with pandas; flagged 4 invalid readings.</li>
+        <li>Built a SQLite star schema and SQL analysis with CTEs and window functions.</li>
+        <li>Compared conditions with Welch t-tests and cross-checked SQL against Python results.</li>
+      </ul>
+      <p><strong>Python · SQL · Power BI · Tableau</strong></p>
+      <p><a href="https://github.com/eirini-chrysovalanto-efthymiou/labscope">Project</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/labscope/blob/main/labscope/clean.py">Cleaning (pandas)</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/labscope/tree/main/sql">SQL analysis</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/labscope/blob/main/labscope/stats.py">Statistics</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/labscope/tree/main/bi">Power BI &amp; Tableau</a></p>
     </td>
   </tr>
   <tr>
-    <td width="190" height="190" align="center" valign="middle"><img src="assets/signalscope-chart.svg" width="170" alt="SignalScope — average download speed and median latency across the 2.4 GHz and 5 GHz bands"></td>
+    <td width="216" align="center" valign="middle"><a href="assets/signalscope-chart.svg"><img src="assets/signalscope-square.svg" width="205" height="205" alt="SignalScope project preview"></a></td>
     <td valign="middle">
       <h3>SignalScope</h3>
-    <p><strong>From 72 Wi‑Fi measurements to an interactive dashboard.</strong> It validates CSV records in Python, stores them in SQLite, and compares connection quality across locations and frequency bands.</p>
-    <p><strong>What the demo shows:</strong> Select 5 GHz and the dashboard updates from 72 samples to 36. It recalculates the charts and the average download speed (123.2 Mbps across all bands; 147.0 Mbps in the 5 GHz subset). The data are synthetic; these figures demonstrate the workflow, not real network performance.</p>
-    <p><a href="https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/projects/signalscope">Project</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/projects/signalscope/signalscope/storage.py">Python import</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/projects/signalscope/signalscope/analysis.sql">SQL analysis</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/actions">Automated checks</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/projects/signalscope/THIRD_PARTY.md">Code credits</a></p>
+      <p><strong>Interactive Wi-Fi quality dashboard</strong></p>
+      <ul>
+        <li>Validated 72 synthetic measurements and imported them into SQLite.</li>
+        <li>Compared speed and latency across bands and locations.</li>
+        <li>Built filters that update metrics and charts interactively.</li>
+      </ul>
+      <p><strong>Python · SQLite · data visualisation</strong></p>
+      <p><a href="https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/projects/signalscope">Project</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/projects/signalscope/signalscope/storage.py">Python import</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/projects/signalscope/signalscope/analysis.sql">SQL analysis</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/actions">Automated checks</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/projects/signalscope/THIRD_PARTY.md">Code credits</a></p>
     </td>
   </tr>
   <tr>
-    <td width="190" height="190" align="center" valign="middle"><img src="assets/retail-bi-scorecard.svg" width="170" alt="Retail BI Scorecard — revenue, orders and average-order-value KPIs, revenue by month and revenue by category"></td>
+    <td width="216" align="center" valign="middle"><a href="assets/retail-bi-scorecard.svg"><img src="assets/retail-scorecard-square.svg" width="205" height="205" alt="Retail BI Scorecard project preview"></a></td>
     <td valign="middle">
       <h3>Retail BI Scorecard</h3>
-    <p><strong>A tested ETL pipeline and star schema that turn synthetic sales into a decision-ready scorecard.</strong> Built in Python and SQLite, with revenue and orders KPIs cross-indexed by month and product category.</p>
-    <p><a href="https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/bi-learning-path">BI foundations &amp; model</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/bi-learning-path/examples/model/retail-scorecard.svg">Scorecard model</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/python-learning-path">Python &amp; SQL analysis</a></p>
+      <p><strong>Sales analytics and business intelligence</strong></p>
+      <ul>
+        <li>Built a tested ETL pipeline and star schema using synthetic sales.</li>
+        <li>Tracked revenue, orders and average order value by month and category.</li>
+        <li>Prepared reporting datasets and KPI visualisations.</li>
+      </ul>
+      <p><strong>Python · SQL · BI modelling</strong></p>
+      <p><a href="https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/bi-learning-path">BI foundations &amp; model</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/bi-learning-path/examples/model/retail-scorecard.svg">Scorecard model</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/python-learning-path">Python &amp; SQL analysis</a></p>
     </td>
   </tr>
 </table>
@@ -92,11 +108,17 @@ These are application projects alongside my main focus on data analysis. The lin
 
 <table>
   <tr>
-    <td width="190" height="190" align="center" valign="middle"><img src="assets/sky-app.png" width="170" alt="Sky app — maps &amp; city buses screen on mobile"></td>
+    <td width="216" align="center" valign="middle"><a href="assets/sky-app.png"><img src="assets/sky-square.svg" width="205" height="205" alt="Sky — student companion project preview"></a></td>
     <td valign="middle">
       <h3>Sky — student companion</h3>
-    <p><strong>Live:</strong> <a href="https://sky-foititiko.pages.dev/">sky-foititiko.pages.dev</a></p>
-    <p>A student-life web app for the University of Ioannina that brings the timetable, campus maps &amp; city buses, notes and an exam-season plan into one mobile-first place. I worked on the design and testing; the standalone build and packaging are done in Python (with SymPy for symbolic maths), and it is hosted on Cloudflare Pages.</p>
+      <p><strong>Student-life web application</strong></p>
+      <ul>
+        <li>Timetable, campus maps and city buses in one mobile interface.</li>
+        <li>Notes and exam-season planning.</li>
+        <li>Contributed to design and testing; packaged in Python and hosted on Cloudflare Pages.</li>
+      </ul>
+      <p><strong>Python · SymPy · Cloudflare Pages</strong></p>
+      <p><strong>Live:</strong> <a href="https://sky-foititiko.pages.dev/">sky-foititiko.pages.dev</a></p>
     </td>
   </tr>
 </table>
