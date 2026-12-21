@@ -8,7 +8,7 @@ University of Ioannina, Greece
 - 🌱 I'm currently developing my Python, SQL, BI and scientific computing skills.
 - 🎯 I'm looking for research and traineeship opportunities where I can apply physics and data analysis together.
 
-📌 [Explore my featured projects ↓](#featured-projects)
+📄 [View my CV (PDF)](Eirini_Chrysovalanto_Efthymiou_CV.pdf) &nbsp;·&nbsp; 📌 [Explore my featured projects ↓](#featured-projects)
 
 ## Tech stack
 
