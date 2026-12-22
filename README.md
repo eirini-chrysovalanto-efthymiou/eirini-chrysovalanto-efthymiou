@@ -1,18 +1,18 @@
 # Hi, I'm Eirini Chrysovalanto Efthymiou 👋
 
-**Physics undergraduate | Data analysis & medical physics**  
+**Physics undergraduate | Data analysis · Scientific computing · Medical physics**  
 University of Ioannina, Greece
 
 - 📊 I enjoy working with raw data, finding patterns and turning measurements into reliable results.
 - 🔬 My interests are medical physics, quantitative imaging and experimental data analysis.
 - 🌱 I'm currently developing my Python, SQL, BI and scientific computing skills.
-- 🎯 I'm looking for research and traineeship opportunities where I can apply physics and data analysis together.
+- 🎯 I share projects that connect scientific computing, quantitative analysis and real-world applications.
 
 📄 [View my CV (PDF)](Eirini_Chrysovalanto_Efthymiou_CV.pdf) &nbsp;·&nbsp; 📌 [Explore my featured projects ↓](#featured-projects)
 
 ## Tech stack
 
-### 📊 Data analysis · main focus
+### 📊 Data analysis
 
 <p>
   <img alt="Python" title="Python" width="36" height="36" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"> <b>Python</b> &nbsp;
@@ -121,7 +121,7 @@ The examples are educational. The project READMEs describe the datasets, checks,
 
 ## Additional application showcases
 
-These are application projects alongside my main focus on data analysis. The linked showcases describe their functionality and technology; I do not present web development as my primary specialisation.
+These are application projects alongside my scientific computing and data analysis portfolio. The linked showcases describe their functionality and technology; I do not present web development as my primary specialisation.
 
 <table>
   <tr>
