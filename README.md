@@ -155,6 +155,22 @@ I started these projects out of curiosity about how the data skills I was learni
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td width="216" align="center" valign="middle"><img src="assets/minecraft-magicbeans-square.svg" width="205" height="205" alt="MagicBeans Minecraft design logo"></td>
+    <td valign="middle">
+      <h3>MagicBeans — Minecraft Designs</h3>
+      <p><strong>Creative game design and modding project</strong></p>
+      <ul>
+        <li>Character concepts, custom world design and interactive game mechanics.</li>
+        <li>Collaborative, AI-assisted development and iterative testing.</li>
+      </ul>
+      <p><strong>Minecraft Java Edition · Fabric</strong></p>
+      <p>Private project archive.</p>
+    </td>
+  </tr>
+</table>
+
 ### Sky Works — Pastry Shop Operations
 
 **Business management platform for everyday retail and production workflows.**
