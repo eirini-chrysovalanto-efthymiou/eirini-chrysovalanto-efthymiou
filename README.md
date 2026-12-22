@@ -121,7 +121,7 @@ The examples are educational. The project READMEs describe the datasets, checks,
 
 ## Additional application showcases
 
-These are application projects alongside my scientific computing and data analysis portfolio. The linked showcases describe their functionality and technology; I do not present web development as my primary specialisation.
+These are AI-assisted application projects that I explored to understand how software can support practical data workflows. My goal was to learn how Python and SQL can be combined with real-world applications, from scientific computing to business data and reporting.
 
 <table>
   <tr>
@@ -152,18 +152,8 @@ These are application projects alongside my scientific computing and data analys
 
 [View project showcase](https://github.com/eirini-chrysovalanto-efthymiou/sky-works-showcase)
 
-### Shift Planner — Workforce Scheduling
 
-**Interactive workforce scheduling tool for flexible date ranges and staff coverage.**
-
-- Calendar-style shift assignments, staff lists, filtering, undo and batch editing.
-- Coverage monitoring and scheduling checks, with PDF and CSV export in supported environments.
-
-**Application stack:** HTML · CSS · JavaScript
-
-[View project showcase](https://github.com/eirini-chrysovalanto-efthymiou/shift-planner-showcase)
-
-*Both are development showcases. Source code, private application links and business or employee data remain private.*
+*The Sky Works showcase describes its functionality; its source code, private application links and business or employee data remain private.*
 
 ## Languages
 
