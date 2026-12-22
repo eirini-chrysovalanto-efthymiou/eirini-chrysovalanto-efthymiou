@@ -121,7 +121,7 @@ The examples are educational. The project READMEs describe the datasets, checks,
 
 ## Additional application showcases
 
-These are AI-assisted application projects that I explored to understand how software can support practical data workflows. My goal was to learn how Python and SQL can be combined with real-world applications, from scientific computing to business data and reporting.
+I started these projects out of curiosity about how the data skills I was learning could be used in practice. With AI-assisted development, I explored how SQL databases can support everyday application workflows and how Python and data analysis can fit into the wider process.
 
 <table>
   <tr>
