@@ -98,6 +98,20 @@ Relevant university studies include Medical Physics and Radiation Physics, intro
       <p><a href="https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/bi-learning-path">BI foundations &amp; model</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/bi-learning-path/examples/model/retail-scorecard.svg">Scorecard model</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/python-learning-path">Python &amp; SQL analysis</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="216" align="center" valign="middle"><a href="https://github.com/eirini-chrysovalanto-efthymiou/cloudflare-sql-demo"><img src="assets/cloudflare-sql-square.svg" width="205" height="205" alt="Cloudflare SQL Demo: quiz-to-database workflow"></a></td>
+    <td valign="middle">
+      <h3>Cloudflare SQL Demo</h3>
+      <p><strong>Educational data collection and SQL reporting</strong></p>
+      <ul>
+        <li>Collects quiz responses in a SQL database with a participation code and computes scores on the backend.</li>
+        <li>Includes queries for individual answers, overall scores and synthetic test submissions.</li>
+        <li>AI-assisted educational prototype, verified with local SQLite tests and documented for Cloudflare Workers and D1.</li>
+      </ul>
+      <p><strong>SQL · SQLite · Cloudflare Workers · D1 · JavaScript</strong></p>
+      <p><a href="https://github.com/eirini-chrysovalanto-efthymiou/cloudflare-sql-demo">Project &amp; setup guide</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/cloudflare-sql-demo/blob/main/schema.sql">Database schema</a> · <a href="https://github.com/eirini-chrysovalanto-efthymiou/cloudflare-sql-demo/blob/main/answers.sql">SQL reporting</a></p>
+    </td>
+  </tr>
 </table>
 
 ## Data analysis
@@ -106,6 +120,7 @@ Relevant university studies include Medical Physics and Radiation Physics, intro
 | --- | --- |
 | [Python & retail-data analysis](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/python-learning-path) | Data preparation in NumPy and Pandas, charts in Matplotlib and Plotly, and an end-to-end case using synthetic sales data. |
 | [SQL & retail analytics](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/sql-learning-path) | Joins, CTEs, window functions, and transactions. The [MySQL 8.4 check](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/sql-learning-path/mysql) compares 50 statements against the SQLite results. |
+| [Cloudflare SQL Demo](https://github.com/eirini-chrysovalanto-efthymiou/cloudflare-sql-demo) | Quiz response collection, a SQLite-compatible database schema and SQL reporting with synthetic submissions; deployment guide for Cloudflare D1. |
 | [BI foundations](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/tree/main/bi-learning-path) | A verified [retail sales scorecard](https://github.com/eirini-chrysovalanto-efthymiou/TELECOM__fundamentals_MATLAB/blob/main/bi-learning-path/examples/model/retail-scorecard.svg), backed by a tested ETL pipeline and star schema. Includes Power Query, DAX, and Tableau study material. |
 
 ## Scientific programming & coursework
